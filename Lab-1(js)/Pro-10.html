@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        height: 500px;
+        width: 900px;
+        border-radius: 100px;
+        margin-left: 300px;
+        margin-top: 100px;
+        background-color: rgb(255, 208, 0);
+        text-align: center;
+        padding-top: 100px;
+        font: larger;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box" id="box"><h1 id="msg">Mouse Event Demo</h1></div>
+    <button>click me</button>
+
+    <script>
+      var h1 = document.getElementById("msg");
+      var box = document.getElementById("box");
+
+      box.addEventListener("mouseenter", (e) => {
+        h1.innerHTML = "mouse Enter";
+      });
+
+      box.addEventListener("mouseleave", (e) => {
+        h1.innerHTML = "mouse Out";
+      });
+
+      document.addEventListener("keydown", (e) => {
+        h1.innerHTML = "Key pressed , " + e.key;
+      });
+    </script>
+  </body>
+</html>
